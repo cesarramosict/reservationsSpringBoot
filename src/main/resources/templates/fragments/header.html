@@ -35,6 +35,9 @@
                 <li sec:authorize="hasRole('ADMIN')">
                     <a th:href="@{/artists/create}">Nouvel artiste</a>
                 </li>
+                <li sec:authorize="hasRole('ADMIN')">
+                    <a th:href="@{/admin}">Administration</a>
+                </li>
             </ul>
         </div>
         <div style="float:right">
