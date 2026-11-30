@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layouts/main}">
+<head>
+    <title>Accès refusé</title>
+</head>
+<body>
+<div layout:fragment="content">
+    <!-- Page affichée automatiquement par Spring Boot pour toute erreur 403 (accès interdit) -->
+    <h2>Accès refusé</h2>
+    <p>Vous n'avez pas les droits nécessaires pour accéder à cette page.</p>
+    <p>Cette action est réservée à l'administrateur.</p>
+    <p><a th:href="@{/}">Retour à l'accueil</a></p>
+</div>
+</body>
+</html>
