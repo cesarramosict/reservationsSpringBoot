@@ -1,6 +1,6 @@
 package be.iccbxl.pid.reservationsspringboot.repository;
 
-import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 import be.iccbxl.pid.reservationsspringboot.model.Locality;
 
@@ -9,7 +9,7 @@ import be.iccbxl.pid.reservationsspringboot.model.Locality;
  *
  * @author Julio Ramos do Carmo
  */
-public interface LocalityRepository extends CrudRepository<Locality, Long> {
+public interface LocalityRepository extends JpaRepository<Locality, Long> {
 
     // Cherche une localité par son code postal
     Locality findByPostalCode(String postalCode);

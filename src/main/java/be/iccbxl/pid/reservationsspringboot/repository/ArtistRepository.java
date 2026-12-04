@@ -2,7 +2,7 @@ package be.iccbxl.pid.reservationsspringboot.repository;
 
 import java.util.List;
 
-import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 import be.iccbxl.pid.reservationsspringboot.model.Artist;
 
@@ -11,7 +11,7 @@ import be.iccbxl.pid.reservationsspringboot.model.Artist;
  *
  * @author Julio Ramos do Carmo
  */
-public interface ArtistRepository extends CrudRepository<Artist, Long> {
+public interface ArtistRepository extends JpaRepository<Artist, Long> {
 
     // Cherche les artistes par leurs nom de famille
     List<Artist> findByLastname(String lastname);

@@ -1,6 +1,6 @@
 package be.iccbxl.pid.reservationsspringboot.repository;
 
-import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 import be.iccbxl.pid.reservationsspringboot.model.Role;
 
@@ -9,7 +9,7 @@ import be.iccbxl.pid.reservationsspringboot.model.Role;
  *
  * @author Julio Ramos do Carmo
  */
-public interface RoleRepository extends CrudRepository<Role, Long> {
+public interface RoleRepository extends JpaRepository<Role, Long> {
 
     // Cherche un rôle par son nom (ex. « admin »)
     Role findByRole(String role);

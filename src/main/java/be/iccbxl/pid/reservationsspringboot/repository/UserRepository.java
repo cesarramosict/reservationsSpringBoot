@@ -3,7 +3,7 @@ package be.iccbxl.pid.reservationsspringboot.repository;
 import java.util.List;
 import java.util.Optional;
 
-import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 import be.iccbxl.pid.reservationsspringboot.model.User;
 
@@ -12,7 +12,7 @@ import be.iccbxl.pid.reservationsspringboot.model.User;
  *
  * @author Julio Ramos do Carmo
  */
-public interface UserRepository extends CrudRepository<User, Long> {
+public interface UserRepository extends JpaRepository<User, Long> {
 
     // Cherche un utilisateur par son login (unique)
     User findByLogin(String login);
